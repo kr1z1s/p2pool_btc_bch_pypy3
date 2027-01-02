@@ -52,6 +52,16 @@ Quick syntax check:
 pypy3 -m compileall -q p2pool
 ```
 
+## Native helpers (build on your machine)
+
+No precompiled `.so` libraries are shipped: shared objects are architecture/libc-specific. Install `gcc`, `make`, `libssl-dev`, then build locally:
+
+```bash
+./build_native.sh
+```
+
+This compiles `p2pool/util/libp2pool_fast.so` from the bundled `p2pool/util/p2pool_fast.c`.
+
 ## Daemon configuration
 
 ### Bitcoin Core (`bitcoind`)
